@@ -22,13 +22,9 @@ Conecte o ESP32 ao computador pelo USB, identifique a porta COM no Arduino IDE e
 
 Abra o terminal na pasta onde você baixou o firmware. Por exemplo, no CMD:
 
-```bat
-cd "%USERPROFILE%\Downloads"
-```
-
 **Substitua COM5 pela porta COM do seu ESP32 em todos os comandos abaixo.**
 
-### Fazer backup da memória flash
+### Fazer backup da memória flash (opcional, mas recomendado)
 
 ```bash
 python -m esptool --chip esp32 --port COM5 read-flash 0x000000 0x400000 backup.bin
@@ -45,7 +41,7 @@ python -m esptool --chip esp32 --port COM5 erase-flash
 ### Gravar o firmware completo
 
 ```bash
-python -m esptool --chip esp32 --port COM5 write-flash 0x0 LC_Gravador_ESP32_V2_Completo.bin
+python -m esptool --chip esp32 --port COM5 write-flash 0x0 gravador.bin
 ```
 
 Aguarde a conclusão da gravação. Caso o esptool não consiga conectar automaticamente, mantenha BOOT pressionado, pressione e solte EN e solte BOOT quando a conexão for estabelecida.
@@ -82,5 +78,8 @@ O portal também permite configurar uma rede Wi-Fi pelo WiFiManager, de forma op
 - Firmware compilado e validado estruturalmente; o funcionamento ainda precisa ser confirmado em uma placa física.
 
 ---
+
+Postamos alguns reels explicativos em nosso insta de como usar esse projeto
+não esquece de deixar seu feedback vlw!
 
 **LC Sistemas — @br.lcsistemas**
