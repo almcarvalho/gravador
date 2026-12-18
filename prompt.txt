@@ -1,0 +1,36 @@
+
+Desenvolva um projeto completo para ESP32 que permita gravar novos firmwares pelo celular, utilizando Wi-Fi, sem precisar de computador após a instalação inicial.
+
+**Hardware:**
+- ESP32 Dev Module com 4 MB de memória flash.
+- Botão BOOT no GPIO 0.
+- Botão EN (RESET).
+- LED de status no GPIO 2.
+- Biblioteca WiFiManager.
+
+**Requisitos:**
+
+1. Desenvolva um bootloader personalizado capaz de iniciar um firmware de recuperação armazenado em uma partição independente.
+2. Ao reiniciar o ESP32, mantenha o LED aceso durante 6 segundos.
+3. Caso o usuário pressione BOOT durante esse intervalo, inicie o modo de gravação.
+4. Crie uma rede Wi-Fi própria, sem senha, com um portal acessível pelo endereço 192.168.4.1.
+5. Desenvolva uma interface responsiva que permita selecionar e gravar arquivos .bin, com barra de progresso e reinicialização automática.
+6. Utilize o LED para indicar os estados de espera, gravação e conclusão.
+7. Preserve o firmware de recuperação mesmo quando o usuário instalar programas que não possuam código OTA.
+8. Utilize partições independentes para o gravador e os aplicativos do usuário.
+9. Valide o firmware recebido antes de alterar a partição de inicialização.
+10. Permita o funcionamento sem internet ou roteador.
+
+**Entregáveis:**
+
+- Código-fonte completo.
+- Bootloader personalizado.
+- Tabela de partições.
+- Firmware de recuperação.
+- Um único arquivo .bin compilado, contendo todos os componentes necessários para a instalação inicial pelo USB.
+- Exemplo de aplicativo para testar a atualização.
+- README.md com instruções completas para instalação utilizando Python e esptool, incluindo backup, limpeza da memória flash e gravação.
+
+Compile os arquivos, verifique a integridade dos binários e informe eventuais limitações. Não entregue apenas exemplos de código: disponibilize o projeto completo e pronto para instalação.
+
+O ponto fundamental desse prompt é exigir um bootloader personalizado e uma partição independente. Sem isso, uma atualização comum via OTA poderá substituir o próprio gravador.
