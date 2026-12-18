@@ -8,11 +8,11 @@ O gravador fica em uma partição independente, permitindo instalar programas de
 
 ## 1. Instalação inicial pelo computador
 
-Esta etapa é necessária apenas uma vez. Utilize o arquivo **LC_Gravador_ESP32_V2_Completo.bin**, que já contém o bootloader, a tabela de partições e o portal de gravação.
+Esta etapa é necessária apenas uma vez. Instale o Python no computador, eu to usando o 3.11.4. Utilize o arquivo **gravador.bin**, que já contém o bootloader, a tabela de partições e o portal de gravação.
 
 ### Instalar o esptool
 
-Com o Python instalado, abra o Prompt de Comando (CMD) e execute:
+Com o Python instalado, abra o vscode com uma pasta vazia, nela iremos trabalhar, abra o terminal nela:
 
 ```bash
 python -m pip install --upgrade esptool
