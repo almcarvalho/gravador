@@ -1,4 +1,4 @@
-# LC Gravador ESP32 V2
+# LC Gravador para ESP32 
 
 Projeto da **LC Sistemas** para gravar novos programas em um ESP32 pelo celular, via Wi-Fi, sem precisar de computador nas próximas atualizações.
 
